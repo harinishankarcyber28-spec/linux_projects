@@ -1,0 +1,7 @@
+linux commands:-
+
+head: Displays the beginning lines of a file (default is the first 10 lines).
+tail: Displays the ending lines of a file (default is the last 10 lines).
+chmod: Changes file permissions (read, write, execute) for users, groups, and others.
+chown: Changes the owner of files or directories.
+df: Reports file system disk space usage.

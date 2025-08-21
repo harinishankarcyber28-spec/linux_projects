@@ -1,0 +1,6 @@
+
+  872  ls
+  873  nano profile.txt 
+  874  nano commands.txt
+  875  ls
+  876  nano log.txt

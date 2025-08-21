@@ -1,0 +1,21 @@
+Name:Harini Sankar 
+Name Roll no:411624149018(my college roll number)
+
+linux commands:-
+
+head: Displays the beginning lines of a file (default is the first 10 lines).
+tail: Displays the ending lines of a file (default is the last 10 lines).
+chmod: Changes file permissions (read, write, execute) for users, groups, and others.
+chown: Changes the owner of files or directories.
+df: Reports file system disk space usage.
+
+History of commands:
+  
+  872  ls
+  873  nano profile.txt 
+  874  nano commands.txt
+  875  ls
+  876  nano log.txt
+
+quotes:	"You don't have to be great to start, but you have to start to be great.” 
+	"Don't watch the clock; do what it does. Keep going." 
